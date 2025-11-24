@@ -26,15 +26,16 @@ recommended by the music student
 
 
 
-
-
--------------------------------
-
-
-
+-----------------------------
 
 
 I did some more consulting of ChatGPT and arrived at a basic question: What is more important, audio quality or UI experience?
 
 UI -> Build an actual app using Godot, it's quite intuitive and is based on event handling like game engines do it
 Fun & Audio quality -> build a web app and use WebAudio structure for good-sounding effects. Only runs in browsers!
+
+-----------------------------
+
+Some more info about WebAudio:
+
+This environment features a graphical user interface that can be used to easily build apps. There, effects like filters, panning, distortion etc are already available. But you can also write these effects yourself using the AudioWorklets package. This allows building DSP on a per-sample basis and basically gives infinite control.
